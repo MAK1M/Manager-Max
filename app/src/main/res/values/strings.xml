@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Manager Max</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Главная</string>
+    <string name="nav_tasks">Задачи</string>
+    <string name="nav_pomodoro">Таймер</string>
+    <string name="nav_gtd">GTD</string>
+    <string name="nav_settings">Ещё</string>
+
+    <!-- Common -->
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="delete">Удалить</string>
+    <string name="edit">Редактировать</string>
+    <string name="done">Готово</string>
+    <string name="start">Начать</string>
+    <string name="pause">Пауза</string>
+    <string name="resume">Продолжить</string>
+    <string name="stop">Стоп</string>
+    <string name="skip">Пропустить</string>
+    <string name="postpone">Отложить</string>
+    <string name="snooze">Отложить</string>
+    <string name="snooze_15_min">Отложить на 15 мин</string>
+    <string name="snooze_30_min">Отложить на 30 мин</string>
+    <string name="snooze_1_hour">Отложить на 1 час</string>
+    <string name="ok">ОК</string>
+    <string name="back">Назад</string>
+    <string name="all">Все</string>
+    <string name="clear">Очистить</string>
+    <string name="search">Поиск</string>
+    <string name="filter">Фильтр</string>
+    <string name="sort">Сортировка</string>
+    <string name="decrease">Уменьшить</string>
+    <string name="increase">Увеличить</string>
+    <string name="select">Выбрать</string>
+
+    <!-- Task -->
+    <string name="task_name">Название задачи</string>
+    <string name="task_name_required">Название задачи *</string>
+    <string name="task_description">Описание</string>
+    <string name="task_description_hint">Описание (необязательно)</string>
+    <string name="task_category">Категория</string>
+    <string name="task_priority">Приоритет</string>
+    <string name="task_due_date">Срок выполнения</string>
+    <string name="task_type">Тип задачи</string>
+    <string name="task_reminder_time">Время напоминания</string>
+    <string name="create_task">Создать задачу</string>
+    <string name="new_task">Новая задача</string>
+    <string name="edit_task">Редактировать задачу</string>
+    <string name="delete_task">Удалить задачу</string>
+    <string name="complete_task">Завершить задачу</string>
+    <string name="task_completed">Задача завершена</string>
+    <string name="task_deleted">Задача удалена</string>
+    <string name="no_tasks">Нет задач</string>
+    <string name="no_tasks_today">На сегодня задач нет</string>
+    <string name="no_tasks_for_today_add_one">На сегодня задач нет. Добавьте!</string>
+    <string name="no_tasks_yet_create_one">Задач пока нет. Создайте!</string>
+    <string name="no_tasks_match_search">Задачи не найдены</string>
+    <string name="task_not_found">Задача не найдена</string>
+    <string name="task_details">Детали задачи</string>
+    <string name="search_tasks">Поиск задач...</string>
+    <string name="confirm_delete_task_title">Удалить задачу</string>
+    <string name="confirm_delete_task_message">Вы уверены, что хотите удалить \"%1$s\"?</string>
+    <string name="mark_complete">Отметить выполненной</string>
+    <string name="mark_incomplete">Отметить невыполненной</string>
+    <string name="track_time">Отслеживать время</string>
+    <string name="time_tracked">Затрачено времени</string>
+    <string name="no_category">Без категории</string>
+    <string name="select_category">Выбрать категорию</string>
+    <string name="change_status">Изменить статус</string>
+    <string name="change_priority">Изменить приоритет</string>
+    <string name="change_category">Изменить категорию</string>
+    <string name="no_due_date">Без срока</string>
+    <string name="notes">Заметки</string>
+    <string name="created">Создано: %1$s</string>
+    <string name="updated">Обновлено: %1$s</string>
+
+    <!-- Task Types -->
+    <string name="task_type_standard">Обычная</string>
+    <string name="task_type_quick_reminder">Напомин.</string>
+    <string name="task_type_quick_reminder_desc">Просто напомнить в указанное время</string>
+    <string name="task_type_performed">Задача</string>
+    <string name="task_type_performed_desc">Отслеживание времени выполнения</string>
+    <string name="task_type_combined">Комбо</string>
+    <string name="task_type_combined_desc">Напоминание + отслеживание времени</string>
+    <string name="task_type_pomodoro">Помодоро</string>
+
+    <!-- Task Status -->
+    <string name="status_pending">Ожидает</string>
+    <string name="status_in_progress">В работе</string>
+    <string name="status_paused">Приостановлено</string>
+    <string name="status_completed">Завершено</string>
+    <string name="status_todo">К выполнению</string>
+    <string name="status">Статус</string>
+
+    <!-- Priority -->
+    <string name="priority_none">Нет</string>
+    <string name="priority_low">Низк.</string>
+    <string name="priority_medium">Сред.</string>
+    <string name="priority_high">Выс.</string>
+    <string name="priority_urgent">!!</string>
+    <string name="priority_p1_urgent">P1 - Срочный</string>
+    <string name="priority_p2_high">P2 - Высокий</string>
+    <string name="priority_p3_medium">P3 - Средний</string>
+    <string name="priority_p4_low">P4 - Низкий</string>
+    <string name="priority">Приоритет</string>
+
+    <!-- Task Filters -->
+    <string name="filter_all">Все</string>
+    <string name="filter_todo">К выполнению</string>
+    <string name="filter_in_progress">В работе</string>
+    <string name="filter_completed">Завершено</string>
+
+    <!-- Task Sort -->
+    <string name="sort_due_date">По дате</string>
+    <string name="sort_priority">По приоритету</string>
+    <string name="sort_created_date">По дате создания</string>
+    <string name="sort_title">По названию</string>
+
+    <!-- Categories -->
+    <string name="category_work">Работа</string>
+    <string name="category_study">Учёба</string>
+    <string name="category_personal">Личное</string>
+    <string name="category_custom">Своя категория</string>
+    <string name="add_category">Добавить категорию</string>
+    <string name="category_name">Название категории</string>
+    <string name="category">Категория</string>
+
+    <!-- Home Screen -->
+    <string name="today_tasks">Задачи на сегодня</string>
+    <string name="overdue_tasks">Просроченные</string>
+    <string name="active_timer">Активный таймер</string>
+    <string name="time_spent_today">Время за сегодня</string>
+    <string name="quick_actions">Быстрые действия</string>
+    <string name="add_task">Добавить задачу</string>
+    <string name="start_pomodoro">Запустить помодоро</string>
+    <string name="welcome_back">С возвращением!</string>
+    <string name="no_tasks_scheduled_today">На сегодня задач нет</string>
+    <string name="tasks_progress_today">Вы выполнили %1$d из %2$d задач сегодня</string>
+    <string name="see_all">Все</string>
+    <string name="upcoming">Предстоящие</string>
+
+    <!-- Due Date & Time -->
+    <string name="due_date_time">Дата и время</string>
+    <string name="set_date">Дата</string>
+    <string name="set_time">Время</string>
+    <string name="clear_due_date">Сбросить</string>
+    <string name="estimated_pomodoros">Ожидаемые помодоро</string>
+
+    <!-- Pomodoro -->
+    <string name="pomodoro_work">Работа</string>
+    <string name="pomodoro_short_break">Короткий перерыв</string>
+    <string name="pomodoro_long_break">Длинный перерыв</string>
+    <string name="pomodoro_cycle">Цикл %1$d из %2$d</string>
+    <string name="pomodoro_work_complete">Рабочий период завершён!</string>
+    <string name="pomodoro_break_complete">Перерыв окончен!</string>
+    <string name="pomodoro_session_complete">Сессия помодоро завершена!</string>
+    <string name="pomodoro_select_task">Выберите задачу (необязательно)</string>
+    <string name="pomodoro_without_task">Без задачи</string>
+    <string name="pomodoro_timer">Таймер помодоро</string>
+    <string name="focus_time">Время фокуса</string>
+    <string name="short_break">Короткий перерыв</string>
+    <string name="long_break">Длинный перерыв</string>
+    <string name="current_task">Текущая задача</string>
+    <string name="no_task_selected">Задача не выбрана</string>
+    <string name="session">Сессия</string>
+    <string name="today_stat">Сегодня</string>
+    <string name="select_task">Выбрать задачу</string>
+    <string name="no_task_free_focus">Без задачи (свободный фокус)</string>
+    <string name="pomodoro_settings">Настройки помодоро</string>
+    <string name="work_duration_min">Длительность работы: %1$d мин</string>
+    <string name="short_break_min">Короткий перерыв: %1$d мин</string>
+    <string name="long_break_min">Длинный перерыв: %1$d мин</string>
+    <string name="pomodoros_before_long_break">Помодоро до длинного перерыва: %1$d</string>
+    <string name="auto_start_breaks">Автозапуск перерывов</string>
+    <string name="auto_start_work">Автозапуск работы</string>
+
+    <!-- GTD -->
+    <string name="gtd_inbox">Входящие</string>
+    <string name="gtd_inbox_empty">Входящие пусты. Отлично!</string>
+    <string name="gtd_next_actions">Следующие действия</string>
+    <string name="gtd_projects">Проекты</string>
+    <string name="gtd_someday_maybe">Когда-нибудь</string>
+    <string name="gtd_waiting_for">Ожидание</string>
+    <string name="gtd_weekly_review">Еженедельный обзор</string>
+    <string name="gtd_context">Контекст</string>
+    <string name="gtd_quick_capture">Быстрый ввод</string>
+    <string name="gtd_process">Обработать</string>
+    <string name="inbox">Входящие</string>
+    <string name="items_to_process">%1$d элементов к обработке</string>
+    <string name="capture_anything">Записать что угодно...</string>
+    <string name="add_to_inbox">Добавить во входящие</string>
+    <string name="inbox_help_text">Обработайте каждый элемент: Сделать (&lt; 2 мин), Делегировать, Отложить в \"Следующие действия\" или Удалить</string>
+    <string name="inbox_zero">Inbox Zero!</string>
+    <string name="all_items_processed">Все элементы обработаны</string>
+    <string name="mark_done">Отметить выполненным</string>
+    <string name="process">Обработать</string>
+    <string name="process_title">Обработать: %1$s</string>
+    <string name="what_to_do_with_item">Что сделать с этим элементом?</string>
+    <string name="next_actions">Следующие действия</string>
+    <string name="something_i_need_to_do">Что-то, что нужно сделать</string>
+    <string name="someday_maybe">Когда-нибудь/Может быть</string>
+    <string name="for_future_consideration">Для рассмотрения в будущем</string>
+    <string name="reference">В справку</string>
+    <string name="keep_for_reference">Сохранить для справки</string>
+    <string name="not_needed">Не нужно</string>
+    <string name="toggle_grouping">Переключить группировку</string>
+    <string name="set_context">Установить контекст</string>
+    <string name="no_context">Без контекста</string>
+    <string name="no_next_actions">Нет следующих действий</string>
+    <string name="process_items_from_inbox">Обработайте элементы из Входящих</string>
+
+    <!-- GTD Contexts -->
+    <string name="context_home">@дом</string>
+    <string name="context_office">@офис</string>
+    <string name="context_phone">@телефон</string>
+    <string name="context_computer">@компьютер</string>
+    <string name="context_errands">@поручения</string>
+    <string name="context_anywhere">@везде</string>
+    <string name="context_waiting">@ожидание</string>
+    <string name="context_at_home">Дома</string>
+    <string name="context_at_work">На работе</string>
+    <string name="context_computer_label">Компьютер</string>
+    <string name="context_phone_calls">Телефонные звонки</string>
+    <string name="context_errands_label">Поручения</string>
+    <string name="context_anywhere_label">Где угодно</string>
+    <string name="context_waiting_for">Ожидание</string>
+
+    <!-- GTD Actions -->
+    <string name="gtd_do_now">Сделать сейчас</string>
+    <string name="gtd_delegate">Делегировать</string>
+    <string name="gtd_defer">Отложить</string>
+    <string name="gtd_reference">В справку</string>
+    <string name="gtd_trash">Удалить</string>
+
+    <!-- Time Tracking -->
+    <string name="time_tracking">Отслеживание времени</string>
+    <string name="time_spent">Затрачено времени</string>
+    <string name="time_sessions">История сессий</string>
+    <string name="session_started">Сессия начата</string>
+    <string name="session_paused">Сессия приостановлена</string>
+    <string name="session_resumed">Сессия возобновлена</string>
+    <string name="session_stopped">Сессия завершена</string>
+    <string name="running">Выполняется</string>
+    <string name="paused">Приостановлено</string>
+    <string name="ready_to_start">Готов к запуску</string>
+    <string name="total_time_tracked">Всего отслежено времени</string>
+    <string name="recent_sessions">Недавние сессии</string>
+    <string name="ongoing">в процессе</string>
+
+    <!-- Settings -->
+    <string name="settings">Настройки</string>
+    <string name="settings_pomodoro">Настройки помодоро</string>
+    <string name="settings_work_duration">Длительность работы</string>
+    <string name="settings_short_break">Короткий перерыв</string>
+    <string name="settings_long_break">Длинный перерыв</string>
+    <string name="settings_cycles">Циклов до длинного перерыва</string>
+    <string name="settings_notifications">Уведомления</string>
+    <string name="settings_categories">Управление категориями</string>
+    <string name="settings_contexts">Управление контекстами</string>
+    <string name="settings_theme">Тема оформления</string>
+    <string name="settings_export">Экспорт данных</string>
+    <string name="settings_about">О приложении</string>
+    <string name="minutes">мин</string>
+    <string name="appearance">Внешний вид</string>
+    <string name="dark_mode">Тёмная тема</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="theme_system">Системная</string>
+    <string name="notifications">Уведомления</string>
+    <string name="enable_notifications">Включить уведомления</string>
+    <string name="receive_task_reminders">Получать напоминания о задачах</string>
+    <string name="sound">Звук</string>
+    <string name="play_notification_sounds">Воспроизводить звук уведомлений</string>
+    <string name="vibration">Вибрация</string>
+    <string name="vibrate_on_notifications">Вибрация при уведомлениях</string>
+    <string name="pomodoro_timer_settings">Таймер помодоро</string>
+    <string name="work_duration">Длительность работы</string>
+    <string name="pomodoros_before_long_break_setting">Помодоро до длинного перерыва</string>
+    <string name="gtd_productivity">GTD и продуктивность</string>
+    <string name="daily_planning_reminder">Ежедневное планирование</string>
+    <string name="remind_to_review_daily">Напоминать о ежедневном обзоре задач</string>
+    <string name="weekly_review">Еженедельный обзор</string>
+    <string name="remind_for_gtd_review">Напоминать о еженедельном обзоре GTD</string>
+    <string name="about">О приложении</string>
+    <string name="version">Версия</string>
+    <string name="version_number">1.0.0</string>
+    <string name="open_source_licenses">Лицензии открытого кода</string>
+    <string name="view_third_party_licenses">Просмотр лицензий сторонних библиотек</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_reminders">Напоминания о задачах</string>
+    <string name="notification_channel_reminders_desc">Уведомления о напоминаниях и сроках задач</string>
+    <string name="notification_channel_pomodoro">Помодоро - оповещения</string>
+    <string name="notification_channel_pomodoro_desc">Звуковые уведомления о завершении фазы</string>
+    <string name="notification_channel_pomodoro_progress">Помодоро - прогресс</string>
+    <string name="notification_channel_pomodoro_progress_desc">Тихое отображение таймера</string>
+    <string name="notification_channel_time_tracking">Отслеживание времени</string>
+    <string name="notification_channel_time_tracking_desc">Постоянное уведомление об отслеживании времени</string>
+    <string name="notification_task_reminder">Напоминание: %1$s</string>
+    <string name="notification_time_to_start">Пора: %1$s</string>
+    <string name="notification_timer_running">Таймер работает</string>
+    <string name="notification_tracking">Отслеживается: %1$s</string>
+    <string name="notification_paused">Приостановлено: %1$s</string>
+    <string name="notification_time">Время: %1$s</string>
+
+    <!-- Errors -->
+    <string name="error_unknown">Произошла ошибка</string>
+    <string name="error_save_failed">Не удалось сохранить</string>
+    <string name="error_delete_failed">Не удалось удалить</string>
+    <string name="error_load_failed">Не удалось загрузить данные</string>
+
+    <!-- Date/Time -->
+    <string name="today">Сегодня</string>
+    <string name="tomorrow">Завтра</string>
+    <string name="yesterday">Вчера</string>
+    <string name="select_date">Выбрать дату</string>
+    <string name="select_time">Выбрать время</string>
+    <string name="no_date">Без даты</string>
+    <string name="overdue">Просрочено</string>
+
+    <!-- Confirmation -->
+    <string name="confirm_delete_task">Удалить эту задачу?</string>
+    <string name="confirm_delete_task_message_simple">Вы уверены, что хотите удалить эту задачу?</string>
+    <string name="confirm_delete_category">Удалить эту категорию?</string>
+    <string name="confirm_delete_project">Удалить этот проект?</string>
+    <string name="action_cannot_be_undone">Это действие нельзя отменить</string>
+</resources>
